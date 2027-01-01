@@ -1,0 +1,11 @@
+torch>=2.0.0
+transformers>=4.40.0
+FlagEmbedding>=1.2.10
+openai>=1.30.0
+httpx>=0.27.0
+tqdm
+numpy
+pandas
+Pillow
+PyYAML
+requests
